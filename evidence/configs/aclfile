@@ -1,0 +1,8 @@
+user sensor01
+topic write campus/sensor01/telemetry
+
+user sensor02
+topic write campus/sensor02/telemetry
+
+user bridge
+topic read campus/+/telemetry
