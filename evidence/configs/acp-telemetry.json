@@ -1,0 +1,16 @@
+{
+  "m2m:acp": {
+    "rn": "acp-telemetry",
+    "pv": {
+      "acr": [
+        { "acor": ["Ssensor01", "Ssensor02"], "acop": 1 },
+        { "acor": ["Cbridge"], "acop": 35 }
+      ]
+    },
+    "pvs": {
+      "acr": [
+        { "acor": ["Sadmin"], "acop": 63 }
+      ]
+    }
+  }
+}
