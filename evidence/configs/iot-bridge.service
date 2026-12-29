@@ -1,0 +1,14 @@
+[Unit]
+Description=IoT MQTT to Mobius oneM2M Bridge
+After=network.target mosquitto.service
+
+[Service]
+User=bridge
+Group=bridge
+EnvironmentFile=/etc/iot-bridge/bridge.env
+ExecStart=/opt/bridge/venv/bin/python /opt/bridge/bridge.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
